@@ -1,0 +1,5 @@
+{
+  "name": "hcs-llm-autotrainer-web v1 beta",
+  "description": "A browser-based AI training studio with WebGPU support, dataset building, and quantized Gemma 3B workflows. Made with ❤️ by hcsmedia.",
+  "requestFramePermissions": []
+}
